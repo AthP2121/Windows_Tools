@@ -1,0 +1,6 @@
+# Build output
+**/dist/
+**/build/
+**/*.spec
+.claude/
+CLAUDE.md
